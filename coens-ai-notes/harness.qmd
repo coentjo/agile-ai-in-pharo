@@ -1,0 +1,4 @@
+# Harnesses 
+
+- [Harness Engineering: Anatomy, Architecture, and Evolution of Coding Agents](https://arxiv.org/pdf/2609.00006)
+- [deeplearning.ai - agent-harness-engineering](https://learn.deeplearning.ai/courses/agent-harness-engineering)

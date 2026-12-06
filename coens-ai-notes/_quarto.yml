@@ -134,6 +134,7 @@ book:
         - git-intro.qmd
         - agents.qmd
         - glaido.qmd
+        - harness.qmd
         - deepseek.harness.qmd
         - mcp.qmd
         - experiments/MCP-hands-on.qmd
